@@ -1,27 +1,49 @@
 {
   "trips": [
     {
-      "run_id": "a3c4c7d38b374e76b0bef7c53fd351fb",
-      "started": "2026-12-04T05:05:43+00:00",
+      "run_id": "d0cd1fe7977b4fa4a2941e9a5e7a2907",
+      "started": "2026-12-04T11:05:40+00:00",
       "mode": "live",
       "trip": "jfk",
       "status": "partial",
-      "calendar_queries_planned": 25,
-      "calendar_queries_ok": 25,
-      "calendar_queries_skipped": 5,
+      "calendar_queries_planned": 27,
+      "calendar_queries_ok": 27,
+      "calendar_queries_skipped": 3,
       "calendar_slots": 45,
-      "calendar_prices": 43,
-      "calendar_unknown": 2,
-      "calendar_answered": 43,
+      "calendar_prices": 25,
+      "calendar_unknown": 20,
+      "calendar_answered": 25,
       "verification_planned": 18,
       "verification_searches": 18,
-      "verification_failed": 0,
-      "verified_quotes": 20,
-      "queued_deals": 2,
-      "http_attempts": 139,
+      "verification_failed": 7,
+      "verified_quotes": 13,
+      "queued_deals": 1,
+      "http_attempts": 213,
       "errors": [
-        "DUS/any/10d: 1 of 2 dates got no answer",
-        "FRA/nonstop/10d: 1 of 2 dates got no answer"
+        "DUS/any/10d: 1 of 1 dates got no answer",
+        "FRA/nonstop/10d: 1 of 1 dates got no answer",
+        "DUS/any/8d: 2 of 2 dates got no answer",
+        "FRA/nonstop/8d: 1 of 2 dates got no answer",
+        "FRA/any/8d: 2 of 2 dates got no answer",
+        "AMS/nonstop/8d: 1 of 2 dates got no answer",
+        "AMS/any/8d: 2 of 2 dates got no answer",
+        "DUS/any/9d: 2 of 2 dates got no answer",
+        "FRA/nonstop/9d: 1 of 2 dates got no answer",
+        "FRA/any/9d: 1 of 2 dates got no answer",
+        "AMS/any/9d: 1 of 2 dates got no answer",
+        "DUS/any/10d: 1 of 1 dates got no answer",
+        "FRA/any/10d: 1 of 2 dates got no answer",
+        "FRA/any/11d: 1 of 2 dates got no answer",
+        "AMS/nonstop/11d: 1 of 2 dates got no answer",
+        "DUS/any/12d: 1 of 1 dates got no answer",
+        "Verify DUS/2026-12-23/2026-12-31/any: Google Flights RPC 13; no price data received after retries",
+        "Verify FRA/2026-12-24/2027-01-03/any: Google Flights RPC 13; no price data received after retries",
+        "Verify DUS/2026-12-24/2027-01-04/any: Google Flights RPC 13; no price data received after retries",
+        "Verify AMS/2026-12-23/2027-01-04/any: Google Flights RPC 13; no price data received after retries",
+        "Verify FRA/2026-12-24/2027-01-01/nonstop: Google Flights RPC 13; no price data received after retries",
+        "Verify FRA/2026-12-23/2027-01-03/any: Google Flights RPC 13; no price data received after retries",
+        "Verify FRA/2026-12-23/2027-01-04/nonstop: Google Flights RPC 13; no price data received after retries",
+        "FRA: flight checks stopped after repeated errors; the other airports continue"
       ],
       "config": {
         "origins": [
@@ -70,8 +92,8 @@
         "booked": null,
         "id": "jfk"
       },
-      "incomplete": false,
-      "incomplete_in_row": 0,
+      "incomplete": true,
+      "incomplete_in_row": 1,
       "queued_check_status": 0,
       "calendar_dates_recovered": 0,
       "quotes": [
@@ -80,50 +102,20 @@
           "departure": "2026-12-24",
           "return_date": "2027-01-01",
           "category": "layover",
-          "price": 70900,
-          "outbound_minutes": 540,
-          "inbound_minutes": 1175,
-          "outbound_stops": 0,
+          "price": 71800,
+          "outbound_minutes": 815,
+          "inbound_minutes": 895,
+          "outbound_stops": 1,
           "inbound_stops": 1,
-          "airlines": "DL",
+          "airlines": "AA, AY",
           "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "7288de58d98a2eb221527e88f0deaf03038957b98f28f305f2738f99f57241ec",
-          "baggage": null,
-          "schedule": [
-            "2026-12-24T09:50",
-            "2026-12-24T12:50",
-            "2027-01-01T07:05",
-            "2027-01-02T08:40"
-          ],
-          "layovers": [
-            [],
-            [
-              [
-                "DTW",
-                550
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "FRA",
-          "departure": "2026-12-24",
-          "return_date": "2027-01-03",
-          "category": "layover",
-          "price": 71800,
-          "outbound_minutes": 815,
-          "inbound_minutes": 1141,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "AA, AY",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-24+return+2027-01-03+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "e2d50dceac2c2ef041d42f89f06e3c5fea1edb857c4598afa1ae93530d92599a",
+          "itinerary_id": "aec8974e8a936c633a31dd40d0bc70d75dfef70b7653ec295f67bf5ba06e7b43",
           "baggage": null,
           "schedule": [
             "2026-12-24T11:30",
             "2026-12-24T19:05",
-            "2027-01-03T07:49",
-            "2027-01-04T08:50"
+            "2027-01-01T11:55",
+            "2027-01-02T08:50"
           ],
           "layovers": [
             [
@@ -135,42 +127,7 @@
             [
               [
                 "CLT",
-                500
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "FRA",
-          "departure": "2026-12-24",
-          "return_date": "2027-01-04",
-          "category": "layover",
-          "price": 71800,
-          "outbound_minutes": 815,
-          "inbound_minutes": 728,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "AA, AY",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-24+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "c47c233dd48c840be8e8de002a1cff687f54270a11a207dee074da55882877f1",
-          "baggage": null,
-          "schedule": [
-            "2026-12-24T11:30",
-            "2026-12-24T19:05",
-            "2027-01-04T14:42",
-            "2027-01-05T08:50"
-          ],
-          "layovers": [
-            [
-              [
-                "HEL",
-                110
-              ]
-            ],
-            [
-              [
-                "CLT",
-                96
+                260
               ]
             ]
           ]
@@ -178,22 +135,22 @@
         {
           "origin": "FRA",
           "departure": "2026-12-23",
-          "return_date": "2026-12-31",
+          "return_date": "2027-01-01",
           "category": "layover",
-          "price": 78100,
+          "price": 85200,
           "outbound_minutes": 910,
-          "inbound_minutes": 728,
+          "inbound_minutes": 895,
           "outbound_stops": 1,
           "inbound_stops": 1,
           "airlines": "AA",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-23+return+2026-12-31+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "6a9f0fc7620d2559b8b0a989f36ddb998fa2221f842d04d44d013d069fedf60e",
+          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-23+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
+          "itinerary_id": "c276ddf7c5ea6df3f98252c4dfa994a55a51b5ce93b5820cd6fb22f251156904",
           "baggage": null,
           "schedule": [
             "2026-12-23T10:50",
             "2026-12-23T20:00",
-            "2026-12-31T14:42",
-            "2027-01-01T08:50"
+            "2027-01-01T11:55",
+            "2027-01-02T08:50"
           ],
           "layovers": [
             [
@@ -205,242 +162,42 @@
             [
               [
                 "CLT",
-                96
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "DUS",
-          "departure": "2026-12-23",
-          "return_date": "2026-12-31",
-          "category": "layover",
-          "price": 79500,
-          "outbound_minutes": 675,
-          "inbound_minutes": 650,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "LH, LX",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+DUS+to+JFK+2026-12-23+return+2026-12-31+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "9d671516633a7155f01e3a5c6c2bc8993f660a3eca3632e074f8f8b456ea394f",
-          "baggage": null,
-          "schedule": [
-            "2026-12-23T10:25",
-            "2026-12-23T15:40",
-            "2026-12-31T21:00",
-            "2027-01-01T13:50"
-          ],
-          "layovers": [
-            [
-              [
-                "MUC",
-                75
-              ]
-            ],
-            [
-              [
-                "ZRH",
-                100
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "AMS",
-          "departure": "2026-12-23",
-          "return_date": "2026-12-31",
-          "category": "layover",
-          "price": 81800,
-          "outbound_minutes": 1085,
-          "inbound_minutes": 615,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "AA, BA, IB",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+JFK+2026-12-23+return+2026-12-31+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "0173f98f946356f7bbfbc76b271aa7bec4192dcecd9cd94d42bc042761447c1d",
-          "baggage": null,
-          "schedule": [
-            "2026-12-23T07:10",
-            "2026-12-23T19:15",
-            "2026-12-31T21:00",
-            "2027-01-01T13:15"
-          ],
-          "layovers": [
-            [
-              [
-                "MAD",
-                385
-              ]
-            ],
-            [
-              [
-                "LHR",
-                95
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "DUS",
-          "departure": "2026-12-24",
-          "return_date": "2027-01-04",
-          "category": "layover",
-          "price": 82600,
-          "outbound_minutes": 669,
-          "inbound_minutes": 630,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "DL, KL",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+DUS+to+JFK+2026-12-24+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "80bd413c8013d584e9cc1dff3e3fd20c8201e9764e8d433dff1e0cbb2c8e39ef",
-          "baggage": null,
-          "schedule": [
-            "2026-12-24T06:15",
-            "2026-12-24T11:24",
-            "2027-01-04T21:20",
-            "2027-01-05T13:50"
-          ],
-          "layovers": [
-            [
-              [
-                "AMS",
-                100
-              ]
-            ],
-            [
-              [
-                "AMS",
-                155
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "AMS",
-          "departure": "2026-12-24",
-          "return_date": "2027-01-03",
-          "category": "layover",
-          "price": 82700,
-          "outbound_minutes": 1145,
-          "inbound_minutes": 445,
-          "outbound_stops": 1,
-          "inbound_stops": 0,
-          "airlines": "DL, TP",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+JFK+2026-12-24+return+2027-01-03+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "83caabdb8d7477b49b6fe2658db92faeb50fa7351098467cac40e47ed59b949f",
-          "baggage": null,
-          "schedule": [
-            "2026-12-24T07:00",
-            "2026-12-24T20:05",
-            "2027-01-03T18:35",
-            "2027-01-04T08:00"
-          ],
-          "layovers": [
-            [
-              [
-                "LIS",
-                445
-              ]
-            ],
-            []
-          ]
-        },
-        {
-          "origin": "AMS",
-          "departure": "2026-12-24",
-          "return_date": "2027-01-04",
-          "category": "layover",
-          "price": 82700,
-          "outbound_minutes": 1145,
-          "inbound_minutes": 440,
-          "outbound_stops": 1,
-          "inbound_stops": 0,
-          "airlines": "DL, TP",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+JFK+2026-12-24+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "f47dbd21dacbce0e09a9d421a864e48880c1457d01dd472757b937e8daa09f30",
-          "baggage": null,
-          "schedule": [
-            "2026-12-24T07:00",
-            "2026-12-24T20:05",
-            "2027-01-04T22:40",
-            "2027-01-05T12:00"
-          ],
-          "layovers": [
-            [
-              [
-                "LIS",
-                445
-              ]
-            ],
-            []
-          ]
-        },
-        {
-          "origin": "DUS",
-          "departure": "2026-12-24",
-          "return_date": "2027-01-01",
-          "category": "layover",
-          "price": 85500,
-          "outbound_minutes": 669,
-          "inbound_minutes": 630,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "DL, KL",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+DUS+to+JFK+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "2568ac10371260e3d2f670f0c03eafcda30b81cf5282ac061e85582b8f477c5a",
-          "baggage": null,
-          "schedule": [
-            "2026-12-24T06:15",
-            "2026-12-24T11:24",
-            "2027-01-01T18:35",
-            "2027-01-02T11:05"
-          ],
-          "layovers": [
-            [
-              [
-                "AMS",
-                100
-              ]
-            ],
-            [
-              [
-                "AMS",
-                140
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "FRA",
-          "departure": "2026-12-23",
-          "return_date": "2027-01-01",
-          "category": "layover",
-          "price": 86400,
-          "outbound_minutes": 1059,
-          "inbound_minutes": 895,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "AA",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-23+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "22ed89ec35d5aada8fa2fa29f9c529de514677d55b1763112849da5c816823e8",
-          "baggage": null,
-          "schedule": [
-            "2026-12-23T10:50",
-            "2026-12-23T22:29",
-            "2027-01-01T11:55",
-            "2027-01-02T08:50"
-          ],
-          "layovers": [
-            [
-              [
-                "CLT",
-                338
-              ]
-            ],
-            [
-              [
-                "CLT",
                 260
+              ]
+            ]
+          ]
+        },
+        {
+          "origin": "AMS",
+          "departure": "2026-12-24",
+          "return_date": "2027-01-04",
+          "category": "layover",
+          "price": 90500,
+          "outbound_minutes": 1145,
+          "inbound_minutes": 1100,
+          "outbound_stops": 1,
+          "inbound_stops": 1,
+          "airlines": "TP",
+          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+JFK+2026-12-24+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE",
+          "itinerary_id": "a01e8b72002a09d5d246abc483d9ff7bdb334304067c811f04cfd41209cfcfd0",
+          "baggage": null,
+          "schedule": [
+            "2026-12-24T07:00",
+            "2026-12-24T20:05",
+            "2027-01-04T22:00",
+            "2027-01-05T22:20"
+          ],
+          "layovers": [
+            [
+              [
+                "LIS",
+                445
+              ]
+            ],
+            [
+              [
+                "LIS",
+                490
               ]
             ]
           ]
@@ -522,6 +279,41 @@
         },
         {
           "origin": "AMS",
+          "departure": "2026-12-24",
+          "return_date": "2027-01-03",
+          "category": "layover",
+          "price": 95700,
+          "outbound_minutes": 1145,
+          "inbound_minutes": 635,
+          "outbound_stops": 1,
+          "inbound_stops": 1,
+          "airlines": "LX, TP",
+          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+JFK+2026-12-24+return+2027-01-03+economy+one+adult&curr=EUR&hl=en&gl=DE",
+          "itinerary_id": "9e3d39b9977544c00929088f469c6fbd54248ad65a6a1eb919b53d049541613b",
+          "baggage": null,
+          "schedule": [
+            "2026-12-24T07:00",
+            "2026-12-24T20:05",
+            "2027-01-03T16:25",
+            "2027-01-04T09:00"
+          ],
+          "layovers": [
+            [
+              [
+                "LIS",
+                445
+              ]
+            ],
+            [
+              [
+                "ZRH",
+                60
+              ]
+            ]
+          ]
+        },
+        {
+          "origin": "AMS",
           "departure": "2026-12-23",
           "return_date": "2026-12-31",
           "category": "nonstop",
@@ -539,31 +331,6 @@
             "2026-12-23T14:00",
             "2026-12-31T17:00",
             "2027-01-01T06:00"
-          ],
-          "layovers": [
-            [],
-            []
-          ]
-        },
-        {
-          "origin": "AMS",
-          "departure": "2026-12-23",
-          "return_date": "2027-01-01",
-          "category": "nonstop",
-          "price": 95900,
-          "outbound_minutes": 505,
-          "inbound_minutes": 445,
-          "outbound_stops": 0,
-          "inbound_stops": 0,
-          "airlines": "DL",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+JFK+2026-12-23+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "1a162bde94c32dbca5dcb676efd75b6d63e2fe9e569c490492630dd336eacc20",
-          "baggage": null,
-          "schedule": [
-            "2026-12-23T11:35",
-            "2026-12-23T14:00",
-            "2027-01-01T18:35",
-            "2027-01-02T08:00"
           ],
           "layovers": [
             [],
@@ -596,28 +363,38 @@
           ]
         },
         {
-          "origin": "FRA",
-          "departure": "2026-12-24",
+          "origin": "DUS",
+          "departure": "2026-12-23",
           "return_date": "2027-01-03",
-          "category": "nonstop",
-          "price": 98500,
-          "outbound_minutes": 540,
-          "inbound_minutes": 460,
-          "outbound_stops": 0,
-          "inbound_stops": 0,
-          "airlines": "DL",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-24+return+2027-01-03+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "d043a3c6661f20d1e25fd63d33a8d436b4ee34790b9f625ff02f43ccdec65f83",
+          "category": "layover",
+          "price": 97600,
+          "outbound_minutes": 835,
+          "inbound_minutes": 635,
+          "outbound_stops": 1,
+          "inbound_stops": 1,
+          "airlines": "AF",
+          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+DUS+to+JFK+2026-12-23+return+2027-01-03+economy+one+adult&curr=EUR&hl=en&gl=DE",
+          "itinerary_id": "94648b24de4ce2f5b80a2ca0c48de2c4f954ca5fc672379885a1b2cf699e2342",
           "baggage": null,
           "schedule": [
-            "2026-12-24T09:50",
-            "2026-12-24T12:50",
-            "2027-01-03T19:00",
-            "2027-01-04T08:40"
+            "2026-12-23T14:50",
+            "2026-12-23T22:45",
+            "2027-01-03T21:30",
+            "2027-01-04T14:05"
           ],
           "layovers": [
-            [],
-            []
+            [
+              [
+                "CDG",
+                265
+              ]
+            ],
+            [
+              [
+                "CDG",
+                125
+              ]
+            ]
           ]
         },
         {
@@ -646,24 +423,59 @@
           ]
         },
         {
-          "origin": "FRA",
-          "departure": "2026-12-23",
-          "return_date": "2027-01-04",
+          "origin": "AMS",
+          "departure": "2026-12-24",
+          "return_date": "2027-01-02",
+          "category": "layover",
+          "price": 111200,
+          "outbound_minutes": 665,
+          "inbound_minutes": 630,
+          "outbound_stops": 1,
+          "inbound_stops": 1,
+          "airlines": "FI",
+          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+JFK+2026-12-24+return+2027-01-02+economy+one+adult&curr=EUR&hl=en&gl=DE",
+          "itinerary_id": "bcb5ef45c7e21da319ce6b77fdc875245821321700df148ece676a2f1d68d4ee",
+          "baggage": null,
+          "schedule": [
+            "2026-12-24T12:55",
+            "2026-12-24T18:00",
+            "2027-01-02T19:25",
+            "2027-01-03T11:55"
+          ],
+          "layovers": [
+            [
+              [
+                "KEF",
+                90
+              ]
+            ],
+            [
+              [
+                "KEF",
+                90
+              ]
+            ]
+          ]
+        },
+        {
+          "origin": "AMS",
+          "departure": "2026-12-24",
+          "return_date": "2027-01-02",
           "category": "nonstop",
-          "price": 108300,
-          "outbound_minutes": 515,
+          "price": 111800,
+          "outbound_minutes": 505,
           "inbound_minutes": 440,
           "outbound_stops": 0,
           "inbound_stops": 0,
-          "airlines": "LH",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-23+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "99f883140b3c5d7f11cb61367ba9d1f71128bcc7367af36139ad5615a243a6b6",
+          "airlines": "DL",
+          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+JFK+2026-12-24+return+2027-01-02+economy+one+adult&curr=EUR&hl=en&gl=DE",
+          "itinerary_id": "394c15b65f89c2b7504eb36b921023d8953ebeecd10f8c641afd005b260cbbd6",
           "baggage": null,
           "schedule": [
-            "2026-12-23T11:00",
-            "2026-12-23T13:35",
-            "2027-01-04T15:55",
-            "2027-01-05T05:15"
+            "2026-12-24T11:35",
+            "2026-12-24T14:00",
+            "2027-01-02T22:40",
+            "2027-01-03T12:00"
           ],
           "layovers": [
             [],
@@ -673,25 +485,33 @@
       ]
     },
     {
-      "run_id": "3236aa5e0316472ab163935ccd001a94",
-      "started": "2026-12-04T05:05:43+00:00",
+      "run_id": "03aea8be62dd4ba5b2b0bc31018b9164",
+      "started": "2026-12-04T11:05:40+00:00",
       "mode": "live",
       "trip": "jfk",
-      "status": "ok",
-      "calendar_queries_planned": 16,
-      "calendar_queries_ok": 16,
-      "calendar_queries_skipped": 14,
-      "calendar_slots": 27,
-      "calendar_prices": 18,
-      "calendar_unknown": 9,
-      "calendar_answered": 27,
-      "verification_planned": 18,
-      "verification_searches": 18,
-      "verification_failed": 0,
-      "verified_quotes": 18,
+      "status": "partial",
+      "calendar_queries_planned": 10,
+      "calendar_queries_ok": 10,
+      "calendar_queries_skipped": 20,
+      "calendar_slots": 18,
+      "calendar_prices": 15,
+      "calendar_unknown": 3,
+      "calendar_answered": 15,
+      "verification_planned": 15,
+      "verification_searches": 15,
+      "verification_failed": 4,
+      "verified_quotes": 11,
       "queued_deals": 1,
       "http_attempts": 120,
-      "errors": [],
+      "errors": [
+        "FRA/any/9d: 1 of 2 dates got no answer",
+        "FRA/any/10d: 1 of 2 dates got no answer",
+        "AMS/any/10d: 1 of 2 dates got no answer",
+        "Verify FRA/2026-12-24/2027-01-01/any: Google Flights RPC 13; no price data received after retries",
+        "Verify AMS/2026-12-23/2027-01-04/any: Google Flights RPC 13; no price data received after retries",
+        "Verify AMS/2026-12-24/2027-01-04/any: Google Flights RPC 13; no price data received after retries",
+        "Verify FRA/2026-12-23/2027-01-03/any: Google Flights RPC 13; no price data received after retries"
+      ],
       "config": {
         "origins": [
           "DUS",
@@ -739,46 +559,11 @@
         "booked": null,
         "id": "jfk"
       },
-      "incomplete": false,
-      "incomplete_in_row": 0,
+      "incomplete": true,
+      "incomplete_in_row": 1,
       "queued_check_status": 0,
-      "calendar_dates_recovered": 1,
+      "calendar_dates_recovered": 0,
       "quotes": [
-        {
-          "origin": "FRA",
-          "departure": "2026-12-24",
-          "return_date": "2027-01-01",
-          "category": "layover",
-          "price": 70500,
-          "outbound_minutes": 764,
-          "inbound_minutes": 785,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "UA",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+LGA+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "2725e231b1801ab7b70356087ec861d63de65e071c3d529c1de711f37fbe47d4",
-          "baggage": null,
-          "schedule": [
-            "2026-12-24T17:00",
-            "2026-12-24T23:44",
-            "2027-01-01T14:30",
-            "2027-01-02T09:35"
-          ],
-          "layovers": [
-            [
-              [
-                "IAD",
-                135
-              ]
-            ],
-            [
-              [
-                "ORD",
-                112
-              ]
-            ]
-          ]
-        },
         {
           "origin": "FRA",
           "departure": "2026-12-24",
@@ -922,76 +707,6 @@
         {
           "origin": "FRA",
           "departure": "2026-12-23",
-          "return_date": "2027-01-01",
-          "category": "layover",
-          "price": 78100,
-          "outbound_minutes": 819,
-          "inbound_minutes": 740,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "AA",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+LGA+2026-12-23+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "263d23392fb01a7ef896cf53c442e2202615634f723aa169c25105bb44fa86fa",
-          "baggage": null,
-          "schedule": [
-            "2026-12-23T10:50",
-            "2026-12-23T18:29",
-            "2027-01-01T14:30",
-            "2027-01-02T08:50"
-          ],
-          "layovers": [
-            [
-              [
-                "CLT",
-                114
-              ]
-            ],
-            [
-              [
-                "CLT",
-                110
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "FRA",
-          "departure": "2026-12-23",
-          "return_date": "2027-01-03",
-          "category": "layover",
-          "price": 78100,
-          "outbound_minutes": 819,
-          "inbound_minutes": 1160,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "AA",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+LGA+2026-12-23+return+2027-01-03+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "864bea4d1846e1c27a59949ad310677c6e575d6b52887dd3bee832127a03ad3d",
-          "baggage": null,
-          "schedule": [
-            "2026-12-23T10:50",
-            "2026-12-23T18:29",
-            "2027-01-03T07:30",
-            "2027-01-04T08:50"
-          ],
-          "layovers": [
-            [
-              [
-                "CLT",
-                114
-              ]
-            ],
-            [
-              [
-                "CLT",
-                530
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "FRA",
-          "departure": "2026-12-23",
           "return_date": "2027-01-04",
           "category": "layover",
           "price": 78100,
@@ -1020,41 +735,6 @@
               [
                 "CLT",
                 110
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "FRA",
-          "departure": "2026-12-23",
-          "return_date": "2027-01-02",
-          "category": "layover",
-          "price": 83500,
-          "outbound_minutes": 833,
-          "inbound_minutes": 1120,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "AC",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+LGA+2026-12-23+return+2027-01-02+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "cf921a8b0cb8a312360914ab0cb70074c564814253ee3c2a514a97c5684d6e3e",
-          "baggage": null,
-          "schedule": [
-            "2026-12-23T10:05",
-            "2026-12-23T17:58",
-            "2027-01-02T06:00",
-            "2027-01-03T06:40"
-          ],
-          "layovers": [
-            [
-              [
-                "YYZ",
-                200
-              ]
-            ],
-            [
-              [
-                "YYZ",
-                543
               ]
             ]
           ]
@@ -1090,41 +770,6 @@
               [
                 "IAD",
                 101
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "AMS",
-          "departure": "2026-12-23",
-          "return_date": "2027-01-04",
-          "category": "layover",
-          "price": 95100,
-          "outbound_minutes": 734,
-          "inbound_minutes": 585,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "DL, KL",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-23+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "e2625690b6e7e63ad9e9b5a98132ab0413b82a96a65cb74824d01f6a6b16cbbb",
-          "baggage": null,
-          "schedule": [
-            "2026-12-23T12:15",
-            "2026-12-23T18:29",
-            "2027-01-04T18:00",
-            "2027-01-05T09:45"
-          ],
-          "layovers": [
-            [
-              [
-                "BOS",
-                158
-              ]
-            ],
-            [
-              [
-                "BOS",
-                93
               ]
             ]
           ]
@@ -1201,76 +846,6 @@
         },
         {
           "origin": "AMS",
-          "departure": "2026-12-24",
-          "return_date": "2027-01-04",
-          "category": "layover",
-          "price": 99000,
-          "outbound_minutes": 855,
-          "inbound_minutes": 585,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "DL, KL",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-24+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "8530d03b6350be1923d28e01681c2d2d1e418a0eee430cbef85c9ae66e8f614e",
-          "baggage": null,
-          "schedule": [
-            "2026-12-24T10:25",
-            "2026-12-24T18:40",
-            "2027-01-04T18:00",
-            "2027-01-05T09:45"
-          ],
-          "layovers": [
-            [
-              [
-                "MSP",
-                138
-              ]
-            ],
-            [
-              [
-                "BOS",
-                93
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "AMS",
-          "departure": "2026-12-23",
-          "return_date": "2027-01-02",
-          "category": "layover",
-          "price": 102200,
-          "outbound_minutes": 815,
-          "inbound_minutes": 785,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "UA",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-23+return+2027-01-02+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "462a3cb5776d90f22ab07d5bc121d78b26daa1608482ae592eb5bda6760bb261",
-          "baggage": null,
-          "schedule": [
-            "2026-12-23T11:40",
-            "2026-12-23T19:15",
-            "2027-01-02T14:30",
-            "2027-01-03T09:35"
-          ],
-          "layovers": [
-            [
-              [
-                "ORD",
-                115
-              ]
-            ],
-            [
-              [
-                "ORD",
-                112
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "AMS",
           "departure": "2026-12-23",
           "return_date": "2027-01-03",
           "category": "layover",
@@ -1311,18 +886,18 @@
           "category": "layover",
           "price": 102200,
           "outbound_minutes": 824,
-          "inbound_minutes": 785,
+          "inbound_minutes": 666,
           "outbound_stops": 1,
           "inbound_stops": 1,
           "airlines": "UA",
           "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-24+return+2027-01-02+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "b20c5158ecb3f0617929a605de8e0a23759939efeb44bbcb4bb11b07a4b5e8a9",
+          "itinerary_id": "d4509ccfc02757c7e6be7345377a5885e912900caf6a29d812966bfa80746d97",
           "baggage": null,
           "schedule": [
             "2026-12-24T11:00",
             "2026-12-24T18:44",
-            "2027-01-02T14:30",
-            "2027-01-03T09:35"
+            "2027-01-02T14:59",
+            "2027-01-03T08:05"
           ],
           "layovers": [
             [
@@ -1333,8 +908,8 @@
             ],
             [
               [
-                "ORD",
-                112
+                "IAD",
+                101
               ]
             ]
           ]
@@ -1377,27 +952,27 @@
       ]
     },
     {
-      "run_id": "ea026291bd8e47c1b9f22fda382a9fb9",
-      "started": "2026-12-04T05:05:43+00:00",
+      "run_id": "cc4a558e672a4af2b711a1734bd4f03e",
+      "started": "2026-12-04T11:05:40+00:00",
       "mode": "live",
       "trip": "jfk",
       "status": "partial",
-      "calendar_queries_planned": 27,
-      "calendar_queries_ok": 27,
-      "calendar_queries_skipped": 3,
+      "calendar_queries_planned": 26,
+      "calendar_queries_ok": 26,
+      "calendar_queries_skipped": 4,
       "calendar_slots": 45,
-      "calendar_prices": 44,
-      "calendar_unknown": 1,
-      "calendar_answered": 44,
+      "calendar_prices": 43,
+      "calendar_unknown": 2,
+      "calendar_answered": 43,
       "verification_planned": 18,
       "verification_searches": 18,
-      "verification_failed": 1,
-      "verified_quotes": 17,
-      "queued_deals": 0,
-      "http_attempts": 131,
+      "verification_failed": 0,
+      "verified_quotes": 18,
+      "queued_deals": 1,
+      "http_attempts": 145,
       "errors": [
-        "FRA/nonstop/9d: 1 of 2 dates got no answer",
-        "Verify DUS/2026-12-23/2027-01-03/any: Google Flights RPC 13; no price data received after retries"
+        "DUS/any/9d: 1 of 2 dates got no answer",
+        "FRA/nonstop/12d: 1 of 1 dates got no answer"
       ],
       "config": {
         "origins": [
@@ -1448,9 +1023,9 @@
       },
       "incomplete": false,
       "incomplete_in_row": 0,
-      "queued_check_status": 1,
-      "calendar_dates_recovered": 2,
-      "pruned_rows": 311,
+      "queued_check_status": 0,
+      "calendar_dates_recovered": 1,
+      "pruned_rows": 101,
       "quotes": [
         {
           "origin": "FRA",
@@ -1595,6 +1170,41 @@
         {
           "origin": "DUS",
           "departure": "2026-12-24",
+          "return_date": "2027-01-01",
+          "category": "layover",
+          "price": 71800,
+          "outbound_minutes": 1005,
+          "inbound_minutes": 990,
+          "outbound_stops": 1,
+          "inbound_stops": 1,
+          "airlines": "LH, LX, UA",
+          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+DUS+to+EWR+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
+          "itinerary_id": "12d0981c4a84604729aa7116bc82689741818f44be9890ec6fddcae4d9b43b10",
+          "baggage": null,
+          "schedule": [
+            "2026-12-24T09:45",
+            "2026-12-24T20:30",
+            "2027-01-01T19:30",
+            "2027-01-02T18:00"
+          ],
+          "layovers": [
+            [
+              [
+                "ZRH",
+                375
+              ]
+            ],
+            [
+              [
+                "FRA",
+                485
+              ]
+            ]
+          ]
+        },
+        {
+          "origin": "DUS",
+          "departure": "2026-12-24",
           "return_date": "2027-01-04",
           "category": "layover",
           "price": 77000,
@@ -1630,22 +1240,22 @@
         {
           "origin": "FRA",
           "departure": "2026-12-23",
-          "return_date": "2026-12-31",
+          "return_date": "2027-01-01",
           "category": "layover",
           "price": 77700,
           "outbound_minutes": 1235,
-          "inbound_minutes": 440,
+          "inbound_minutes": 589,
           "outbound_stops": 1,
-          "inbound_stops": 0,
+          "inbound_stops": 1,
           "airlines": "LH, UA",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+EWR+2026-12-23+return+2026-12-31+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "8b21461516ab17a9b39cc1d2067ac7b74da925162a78182d672864b8b2938ef5",
+          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+EWR+2026-12-23+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
+          "itinerary_id": "3a5ac804c63bc6278566f92ba81ba5064b05d273538240fa908b3a9ba29324a0",
           "baggage": null,
           "schedule": [
             "2026-12-23T21:20",
             "2026-12-24T11:55",
-            "2026-12-31T18:00",
-            "2027-01-01T07:20"
+            "2027-01-01T20:11",
+            "2027-01-02T12:00"
           ],
           "layovers": [
             [
@@ -1654,6 +1264,36 @@
                 640
               ]
             ],
+            [
+              [
+                "IAD",
+                40
+              ]
+            ]
+          ]
+        },
+        {
+          "origin": "FRA",
+          "departure": "2026-12-24",
+          "return_date": "2027-01-01",
+          "category": "nonstop",
+          "price": 82000,
+          "outbound_minutes": 510,
+          "inbound_minutes": 460,
+          "outbound_stops": 0,
+          "inbound_stops": 0,
+          "airlines": "LH, UA",
+          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+EWR+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
+          "itinerary_id": "ff014b84c797dde551ce6c4625ecec719413b8e2198cc110cf2bb32acec6269a",
+          "baggage": null,
+          "schedule": [
+            "2026-12-24T13:30",
+            "2026-12-24T16:00",
+            "2027-01-01T19:30",
+            "2027-01-02T09:10"
+          ],
+          "layovers": [
+            [],
             []
           ]
         },
@@ -1730,34 +1370,69 @@
         {
           "origin": "AMS",
           "departure": "2026-12-24",
-          "return_date": "2027-01-03",
+          "return_date": "2027-01-01",
           "category": "layover",
-          "price": 87300,
-          "outbound_minutes": 860,
-          "inbound_minutes": 685,
+          "price": 85200,
+          "outbound_minutes": 690,
+          "inbound_minutes": 620,
           "outbound_stops": 1,
           "inbound_stops": 1,
-          "airlines": "DL, KL, TP",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+EWR+2026-12-24+return+2027-01-03+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "71759e8e53cc05f787b1eedaea9f725c21030c137376673727ef87f86542dfca",
+          "airlines": "FI",
+          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+EWR+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
+          "itinerary_id": "6c622c4f996cd1d39ad3666bbc0fd6711dda506ad0438bd19c8fcc81416e04df",
           "baggage": null,
           "schedule": [
-            "2026-12-24T07:00",
-            "2026-12-24T15:20",
-            "2027-01-03T19:30",
-            "2027-01-04T12:55"
+            "2026-12-24T12:55",
+            "2026-12-24T18:25",
+            "2027-01-01T19:35",
+            "2027-01-02T11:55"
           ],
           "layovers": [
             [
               [
-                "LIS",
-                140
+                "KEF",
+                100
               ]
             ],
             [
               [
-                "ATL",
-                45
+                "KEF",
+                85
+              ]
+            ]
+          ]
+        },
+        {
+          "origin": "DUS",
+          "departure": "2026-12-23",
+          "return_date": "2027-01-03",
+          "category": "layover",
+          "price": 85600,
+          "outbound_minutes": 1005,
+          "inbound_minutes": 960,
+          "outbound_stops": 1,
+          "inbound_stops": 1,
+          "airlines": "LX, UA, VL",
+          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+DUS+to+EWR+2026-12-23+return+2027-01-03+economy+one+adult&curr=EUR&hl=en&gl=DE",
+          "itinerary_id": "a067bf8ed4e7579d89494dff306f88681ab91ce91cc24068516918cac37cc86e",
+          "baggage": null,
+          "schedule": [
+            "2026-12-23T09:45",
+            "2026-12-23T20:30",
+            "2027-01-03T17:15",
+            "2027-01-04T15:15"
+          ],
+          "layovers": [
+            [
+              [
+                "ZRH",
+                375
+              ]
+            ],
+            [
+              [
+                "MUC",
+                420
               ]
             ]
           ]
@@ -1767,7 +1442,7 @@
           "departure": "2026-12-24",
           "return_date": "2027-01-03",
           "category": "nonstop",
-          "price": 89200,
+          "price": 87900,
           "outbound_minutes": 510,
           "inbound_minutes": 460,
           "outbound_stops": 0,
@@ -1789,41 +1464,6 @@
         },
         {
           "origin": "AMS",
-          "departure": "2026-12-24",
-          "return_date": "2027-01-01",
-          "category": "layover",
-          "price": 91900,
-          "outbound_minutes": 860,
-          "inbound_minutes": 905,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "DL, KL, TP",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+EWR+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "6009566df314a9151c297551d9ac2d981d78f9b4e5366c457030e6b7b607fb4f",
-          "baggage": null,
-          "schedule": [
-            "2026-12-24T07:00",
-            "2026-12-24T15:20",
-            "2027-01-01T15:50",
-            "2027-01-02T12:55"
-          ],
-          "layovers": [
-            [
-              [
-                "LIS",
-                140
-              ]
-            ],
-            [
-              [
-                "ATL",
-                274
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "AMS",
           "departure": "2026-12-23",
           "return_date": "2026-12-31",
           "category": "nonstop",
@@ -1841,31 +1481,6 @@
             "2026-12-23T11:55",
             "2026-12-31T17:35",
             "2027-01-01T07:15"
-          ],
-          "layovers": [
-            [],
-            []
-          ]
-        },
-        {
-          "origin": "FRA",
-          "departure": "2026-12-24",
-          "return_date": "2027-01-01",
-          "category": "nonstop",
-          "price": 96100,
-          "outbound_minutes": 510,
-          "inbound_minutes": 440,
-          "outbound_stops": 0,
-          "inbound_stops": 0,
-          "airlines": "LH",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+EWR+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "6c62db0d39c96b0ee0f36729700df81fd949721415ae7eb50beb3da303f0b755",
-          "baggage": null,
-          "schedule": [
-            "2026-12-24T13:30",
-            "2026-12-24T16:00",
-            "2027-01-01T18:00",
-            "2027-01-02T07:20"
           ],
           "layovers": [
             [],
