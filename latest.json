@@ -1,47 +1,54 @@
 {
   "trips": [
     {
-      "run_id": "e7faa175711c410ca3d9778a3f5b5853",
-      "started": "2026-12-16T19:07:03+00:00",
+      "run_id": "91b2d9ea34d0408a851f63e513fb6cd9",
+      "started": "2026-12-16T23:05:58+00:00",
       "mode": "live",
       "trip": "jfk",
       "status": "partial",
-      "calendar_queries_planned": 36,
-      "calendar_queries_ok": 36,
-      "calendar_queries_skipped": -6,
+      "calendar_queries_planned": 32,
+      "calendar_queries_ok": 32,
+      "calendar_queries_skipped": -2,
       "calendar_slots": 45,
-      "calendar_prices": 37,
-      "calendar_unknown": 8,
-      "calendar_answered": 37,
+      "calendar_prices": 29,
+      "calendar_unknown": 16,
+      "calendar_answered": 29,
       "verification_planned": 18,
-      "verification_searches": 15,
-      "verification_failed": 12,
-      "verified_quotes": 3,
+      "verification_searches": 9,
+      "verification_failed": 9,
+      "verified_quotes": 0,
       "queued_deals": 0,
-      "http_attempts": 171,
+      "http_attempts": 149,
       "errors": [
-        "AMS/nonstop/9d: 1 of 2 dates got no answer",
-        "FRA/nonstop/10d: 1 of 2 dates got no answer",
+        "AMS/nonstop/9d: 1 of 1 dates got no answer",
+        "FRA/nonstop/10d: 1 of 1 dates got no answer",
         "DUS/any/11d: 1 of 1 dates got no answer",
         "FRA/nonstop/11d: 1 of 1 dates got no answer",
-        "FRA/any/11d: 1 of 1 dates got no answer",
-        "AMS/nonstop/12d: 1 of 1 dates got no answer",
-        "FRA/nonstop/9d: 1 of 1 dates got no answer",
-        "DUS/any/10d: 1 of 2 dates got no answer",
+        "FRA/any/8d: 1 of 2 dates got no answer",
+        "AMS/nonstop/8d: 1 of 2 dates got no answer",
+        "DUS/any/9d: 1 of 2 dates got no answer",
+        "FRA/any/9d: 1 of 2 dates got no answer",
+        "DUS/any/10d: 1 of 1 dates got no answer",
+        "FRA/any/10d: 1 of 2 dates got no answer",
+        "AMS/any/10d: 1 of 2 dates got no answer",
+        "AMS/any/11d: 1 of 2 dates got no answer",
+        "DUS/any/12d: 1 of 1 dates got no answer",
+        "FRA/nonstop/12d: 1 of 1 dates got no answer",
+        "FRA/any/12d: 1 of 1 dates got no answer",
+        "AMS/any/12d: 1 of 1 dates got no answer",
         "Verify FRA/2026-12-24/2027-01-04/any: Google Flights RPC 13; no price data received after retries",
+        "Verify AMS/2026-12-23/2026-12-31/any: Google Flights RPC 13; no price data received after retries",
         "Verify AMS/2026-12-24/2027-01-04/nonstop: Google Flights RPC 13; no price data received after retries",
         "Verify DUS/2026-12-24/2027-01-04/any: Google Flights RPC 13; no price data received after retries",
         "Verify FRA/2026-12-24/2027-01-04/nonstop: Google Flights RPC 13; no price data received after retries",
+        "Verify FRA/2026-12-24/2027-01-01/any: Google Flights RPC 13; no price data received after retries",
+        "FRA: flight checks stopped after repeated errors; the other airports continue",
         "Verify DUS/2026-12-23/2026-12-31/any: Google Flights RPC 13; no price data received after retries",
-        "Verify FRA/2026-12-24/2027-01-03/nonstop: Google Flights RPC 13; no price data received after retries",
-        "Verify FRA/2026-12-24/2027-01-03/any: Google Flights RPC 13; no price data received after retries",
-        "Verify AMS/2026-12-24/2027-01-04/any: Google Flights RPC 13; no price data received after retries",
+        "Verify AMS/2026-12-23/2027-01-04/nonstop: Google Flights RPC 13; no price data received after retries",
+        "AMS: flight checks stopped after repeated errors; the other airports continue",
         "Verify DUS/2026-12-24/2027-01-01/any: Google Flights RPC 13; no price data received after retries",
         "DUS: flight checks stopped after repeated errors; the other airports continue",
-        "Verify AMS/2026-12-23/2026-12-31/nonstop: Google Flights RPC 13; no price data received after retries",
-        "AMS: flight checks stopped after repeated errors; the other airports continue",
-        "Verify FRA/2026-12-23/2026-12-31/any: Google Flights RPC 13; no price data received after retries",
-        "Verify FRA/2026-12-23/2027-01-01/any: Google Flights RPC 13; no price data received after retries"
+        "No shortlisted itinerary passed round-trip, duration and currency checks"
       ],
       "config": {
         "origins": [
@@ -91,140 +98,43 @@
         "id": "jfk"
       },
       "incomplete": true,
-      "incomplete_in_row": 2,
+      "incomplete_in_row": 3,
       "queued_check_status": 1,
-      "calendar_dates_recovered": 20,
-      "quotes": [
-        {
-          "origin": "FRA",
-          "departure": "2026-12-24",
-          "return_date": "2027-01-01",
-          "category": "layover",
-          "price": 73800,
-          "outbound_minutes": 655,
-          "inbound_minutes": 645,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "FI",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "8a72fe72cd89db624e9abd80231cbcbdbfd3ca6de96740424067b19d7a9ceb27",
-          "baggage": null,
-          "schedule": [
-            "2026-12-24T13:05",
-            "2026-12-24T18:00",
-            "2027-01-01T19:25",
-            "2027-01-02T12:10"
-          ],
-          "layovers": [
-            [
-              [
-                "KEF",
-                55
-              ]
-            ],
-            [
-              [
-                "KEF",
-                75
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "AMS",
-          "departure": "2026-12-23",
-          "return_date": "2026-12-31",
-          "category": "layover",
-          "price": 77800,
-          "outbound_minutes": 865,
-          "inbound_minutes": 615,
-          "outbound_stops": 1,
-          "inbound_stops": 1,
-          "airlines": "AA, BA, IB",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+JFK+2026-12-23+return+2026-12-31+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "f9a37a4a54a9ba62b79203582fe90a6cbd7329b45ec548c67af6b142a70b6f8f",
-          "baggage": null,
-          "schedule": [
-            "2026-12-23T07:10",
-            "2026-12-23T15:35",
-            "2026-12-31T21:00",
-            "2027-01-01T13:15"
-          ],
-          "layovers": [
-            [
-              [
-                "MAD",
-                145
-              ]
-            ],
-            [
-              [
-                "LHR",
-                95
-              ]
-            ]
-          ]
-        },
-        {
-          "origin": "FRA",
-          "departure": "2026-12-23",
-          "return_date": "2026-12-31",
-          "category": "nonstop",
-          "price": 109100,
-          "outbound_minutes": 515,
-          "inbound_minutes": 440,
-          "outbound_stops": 0,
-          "inbound_stops": 0,
-          "airlines": "LH",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-23+return+2026-12-31+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "ffeaaf0a1b6a34252dbd9dfff8a1c32790067974a839839a0761b9b4f37abf2f",
-          "baggage": null,
-          "schedule": [
-            "2026-12-23T11:00",
-            "2026-12-23T13:35",
-            "2026-12-31T15:55",
-            "2027-01-01T05:15"
-          ],
-          "layovers": [
-            [],
-            []
-          ]
-        }
-      ]
+      "calendar_dates_recovered": 4,
+      "quotes": []
     },
     {
-      "run_id": "b40d4ae3379c47d5875e7c4b1dcb4aed",
-      "started": "2026-12-16T19:07:03+00:00",
+      "run_id": "c2933258feff4a2981e8c1737ef955f0",
+      "started": "2026-12-16T23:05:58+00:00",
       "mode": "live",
       "trip": "jfk",
       "status": "partial",
-      "calendar_queries_planned": 11,
-      "calendar_queries_ok": 11,
-      "calendar_queries_skipped": 19,
+      "calendar_queries_planned": 12,
+      "calendar_queries_ok": 12,
+      "calendar_queries_skipped": 18,
       "calendar_slots": 18,
-      "calendar_prices": 9,
-      "calendar_unknown": 9,
-      "calendar_answered": 9,
-      "verification_planned": 11,
-      "verification_searches": 7,
-      "verification_failed": 6,
-      "verified_quotes": 1,
+      "calendar_prices": 15,
+      "calendar_unknown": 3,
+      "calendar_answered": 15,
+      "verification_planned": 15,
+      "verification_searches": 10,
+      "verification_failed": 8,
+      "verified_quotes": 2,
       "queued_deals": 0,
-      "http_attempts": 83,
+      "http_attempts": 108,
       "errors": [
-        "FRA/any/8d: 2 of 2 dates got no answer",
-        "FRA/any/10d: 1 of 2 dates got no answer",
-        "AMS/any/11d: 2 of 2 dates got no answer",
-        "FRA/any/9d: 2 of 2 dates got no answer",
-        "AMS/any/9d: 1 of 1 dates got no answer",
-        "AMS/any/12d: 1 of 1 dates got no answer",
+        "AMS/any/11d: 1 of 2 dates got no answer",
+        "AMS/any/10d: 1 of 2 dates got no answer",
+        "FRA/any/11d: 1 of 2 dates got no answer",
         "Verify FRA/2026-12-24/2027-01-01/any: Google Flights RPC 13; no price data received after retries",
-        "Verify FRA/2026-12-24/2027-01-04/any: Google Flights RPC 13; no price data received after retries",
+        "Verify AMS/2026-12-24/2027-01-04/any: Google Flights RPC 13; no price data received after retries",
         "Verify AMS/2026-12-23/2026-12-31/any: Google Flights RPC 13; no price data received after retries",
-        "Verify FRA/2026-12-23/2027-01-03/any: Google Flights RPC 13; no price data received after retries",
+        "Verify FRA/2026-12-24/2027-01-03/any: Google Flights RPC 13; no price data received after retries",
+        "Verify FRA/2026-12-24/2027-01-04/any: Google Flights RPC 13; no price data received after retries",
         "FRA: flight checks stopped after repeated errors; the other airports continue",
         "Verify AMS/2026-12-24/2027-01-01/any: Google Flights RPC 13; no price data received after retries",
-        "Verify AMS/2026-12-24/2027-01-03/any: Google Flights RPC 13; no price data received after retries",
+        "Verify AMS/2026-12-23/2027-01-02/any: Google Flights RPC 13; no price data received after retries",
+        "Verify AMS/2026-12-24/2027-01-02/any: Google Flights RPC 13; no price data received after retries",
         "AMS: flight checks stopped after repeated errors; the other airports continue"
       ],
       "config": {
@@ -275,41 +185,76 @@
         "id": "jfk"
       },
       "incomplete": true,
-      "incomplete_in_row": 3,
+      "incomplete_in_row": 4,
       "queued_check_status": 1,
-      "calendar_dates_recovered": 5,
+      "calendar_dates_recovered": 8,
       "quotes": [
         {
           "origin": "AMS",
-          "departure": "2026-12-24",
-          "return_date": "2027-01-04",
+          "departure": "2026-12-23",
+          "return_date": "2027-01-01",
           "category": "layover",
-          "price": 110500,
-          "outbound_minutes": 815,
-          "inbound_minutes": 585,
+          "price": 110400,
+          "outbound_minutes": 734,
+          "inbound_minutes": 885,
           "outbound_stops": 1,
           "inbound_stops": 1,
           "airlines": "DL, KL",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-24+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "55818b8a6e39d624d9ac3fd6db7394c3c02b15e5801c6f83fca4ced8d71592bc",
+          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-23+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE",
+          "itinerary_id": "4ec486ad77beb5f037b0c8e7c3f0e05157fe3b3a8e14d7af4cd711b5819142e2",
           "baggage": null,
           "schedule": [
-            "2026-12-24T10:10",
-            "2026-12-24T17:45",
-            "2027-01-04T18:00",
-            "2027-01-05T09:45"
+            "2026-12-23T12:15",
+            "2026-12-23T18:29",
+            "2027-01-01T13:00",
+            "2027-01-02T09:45"
           ],
           "layovers": [
             [
               [
-                "DTW",
-                175
+                "BOS",
+                158
               ]
             ],
             [
               [
                 "BOS",
-                93
+                392
+              ]
+            ]
+          ]
+        },
+        {
+          "origin": "AMS",
+          "departure": "2026-12-23",
+          "return_date": "2027-01-04",
+          "category": "layover",
+          "price": 139300,
+          "outbound_minutes": 815,
+          "inbound_minutes": 666,
+          "outbound_stops": 1,
+          "inbound_stops": 1,
+          "airlines": "UA",
+          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-23+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE",
+          "itinerary_id": "74f2a978b9cba839883ec9573f382558155148f73d2e8beb10a9218d9d907158",
+          "baggage": null,
+          "schedule": [
+            "2026-12-23T11:40",
+            "2026-12-23T19:15",
+            "2027-01-04T14:59",
+            "2027-01-05T08:05"
+          ],
+          "layovers": [
+            [
+              [
+                "ORD",
+                115
+              ]
+            ],
+            [
+              [
+                "IAD",
+                101
               ]
             ]
           ]
@@ -317,43 +262,44 @@
       ]
     },
     {
-      "run_id": "5d58a87669cc4c48a87893e8c006bbfc",
-      "started": "2026-12-16T19:07:03+00:00",
+      "run_id": "fb4921bb2b73488b946aec68ca14fb42",
+      "started": "2026-12-16T23:05:58+00:00",
       "mode": "live",
       "trip": "jfk",
       "status": "partial",
-      "calendar_queries_planned": 42,
-      "calendar_queries_ok": 42,
-      "calendar_queries_skipped": -12,
+      "calendar_queries_planned": 40,
+      "calendar_queries_ok": 35,
+      "calendar_queries_skipped": -10,
       "calendar_slots": 54,
-      "calendar_prices": 33,
-      "calendar_unknown": 21,
-      "calendar_answered": 38,
+      "calendar_prices": 27,
+      "calendar_unknown": 22,
+      "calendar_answered": 33,
       "verification_planned": 18,
-      "verification_searches": 3,
-      "verification_failed": 2,
-      "verified_quotes": 1,
+      "verification_searches": 1,
+      "verification_failed": 1,
+      "verified_quotes": 0,
       "queued_deals": 0,
-      "http_attempts": 125,
+      "http_attempts": 104,
       "errors": [
-        "DUS/nonstop/8d: 1 of 1 dates got no answer",
-        "AMS/nonstop/8d: 1 of 1 dates got no answer",
-        "FRA/nonstop/10d: 1 of 1 dates got no answer",
-        "AMS/nonstop/10d: 1 of 2 dates got no answer",
-        "DUS/nonstop/11d: 1 of 1 dates got no answer",
-        "FRA/any/11d: 1 of 2 dates got no answer",
-        "AMS/any/11d: 1 of 1 dates got no answer",
-        "FRA/any/12d: 1 of 1 dates got no answer",
-        "AMS/any/12d: 1 of 1 dates got no answer",
-        "DUS/nonstop/8d: 1 of 1 dates got no answer",
-        "DUS/any/8d: 1 of 1 dates got no answer",
-        "DUS/nonstop/9d: 1 of 2 dates got no answer",
-        "AMS/nonstop/9d: 1 of 2 dates got no answer",
-        "AMS/any/9d: 1 of 2 dates got no answer",
-        "FRA/nonstop/10d: 1 of 1 dates got no answer",
+        "DUS/nonstop/8d: 1 of 2 dates got no answer",
         "FRA/any/10d: 1 of 1 dates got no answer",
-        "Verify FRA/2026-12-24/2027-01-01/any: Google Flights RPC 13; no price data received after retries",
-        "Verify AMS/2026-12-24/2027-01-01/any: Flight scan time budget exhausted; checkpointing completed searches"
+        "AMS/any/11d: 1 of 1 dates got no answer",
+        "AMS/any/12d: 1 of 1 dates got no answer",
+        "FRA/nonstop/8d: 1 of 2 dates got no answer",
+        "FRA/any/8d: 1 of 2 dates got no answer",
+        "AMS/any/8d: 2 of 2 dates got no answer",
+        "DUS/any/9d: 1 of 2 dates got no answer",
+        "FRA/any/9d: 1 of 2 dates got no answer",
+        "AMS/nonstop/9d: 1 of 1 dates got no answer",
+        "AMS/any/9d: 1 of 1 dates got no answer",
+        "DUS/nonstop/10d: 1 of 2 dates got no answer",
+        "AMS/any/10d: 1 of 2 dates got no answer",
+        "DUS/any/11d: 1 of 2 dates got no answer",
+        "AMS/nonstop/11d: 1 of 2 dates got no answer",
+        "AMS/any/11d: Flight scan time budget exhausted; checkpointing completed searches",
+        "Circuit breaker: stopped after a source block or exhausted budget",
+        "Verify FRA/2026-12-24/2027-01-01/any: Flight scan time budget exhausted; checkpointing completed searches",
+        "No shortlisted itinerary passed round-trip, duration and currency checks"
       ],
       "config": {
         "origins": [
@@ -403,37 +349,11 @@
         "id": "jfk"
       },
       "incomplete": true,
-      "incomplete_in_row": 2,
+      "incomplete_in_row": 3,
       "queued_check_status": 1,
-      "calendar_dates_recovered": 14,
-      "pruned_rows": 138,
-      "quotes": [
-        {
-          "origin": "AMS",
-          "departure": "2026-12-23",
-          "return_date": "2026-12-31",
-          "category": "nonstop",
-          "price": 114800,
-          "outbound_minutes": 520,
-          "inbound_minutes": 460,
-          "outbound_stops": 0,
-          "inbound_stops": 0,
-          "airlines": "UA",
-          "link": "https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+EWR+2026-12-23+return+2026-12-31+economy+one+adult&curr=EUR&hl=en&gl=DE",
-          "itinerary_id": "7db07c9f02490a657afa2bea954e5bc6b604c768e88444a6a01e87c6daa0f51d",
-          "baggage": null,
-          "schedule": [
-            "2026-12-23T09:15",
-            "2026-12-23T11:55",
-            "2026-12-31T17:35",
-            "2027-01-01T07:15"
-          ],
-          "layovers": [
-            [],
-            []
-          ]
-        }
-      ]
+      "calendar_dates_recovered": 12,
+      "pruned_rows": 116,
+      "quotes": []
     }
   ]
 }
