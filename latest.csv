@@ -1,3 +1,3 @@
 trip,destination,origin,departure,return_date,category,price,currency,outbound_minutes,inbound_minutes,outbound_stops,inbound_stops,airlines,link
-jfk,LGA,AMS,2026-12-23,2027-01-01,layover,1104.00,EUR,734,885,1,1,"DL, KL",https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-23+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE
-jfk,LGA,AMS,2026-12-23,2027-01-04,layover,1393.00,EUR,815,666,1,1,UA,https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-23+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,AMS,2026-12-24,2027-01-01,layover,1117.00,EUR,815,885,1,1,"DL, KL",https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,AMS,2026-12-24,2027-01-02,layover,1243.00,EUR,824,666,1,1,UA,https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-24+return+2027-01-02+economy+one+adult&curr=EUR&hl=en&gl=DE
