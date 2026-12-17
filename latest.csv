@@ -1,1 +1,6 @@
 trip,destination,origin,departure,return_date,category,price,currency,outbound_minutes,inbound_minutes,outbound_stops,inbound_stops,airlines,link
+jfk,JFK,FRA,2026-12-24,2027-01-01,nonstop,1060.00,EUR,530,450,0,0,DE,https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,FRA,2026-12-23,2026-12-31,layover,1107.00,EUR,788,616,1,1,"AC, UA",https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+LGA+2026-12-23+return+2026-12-31+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,AMS,2026-12-24,2027-01-01,layover,1117.00,EUR,815,795,1,1,DL,https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,EWR,AMS,2026-12-24,2027-01-01,layover,772.00,EUR,860,970,1,1,TP,https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+EWR+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,EWR,AMS,2026-12-23,2026-12-31,nonstop,1298.00,EUR,520,460,0,0,UA,https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+EWR+2026-12-23+return+2026-12-31+economy+one+adult&curr=EUR&hl=en&gl=DE
