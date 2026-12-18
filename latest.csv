@@ -1,1 +1,20 @@
 trip,destination,origin,departure,return_date,category,price,currency,outbound_minutes,inbound_minutes,outbound_stops,inbound_stops,airlines,link
+jfk,JFK,DUS,2026-12-24,2027-01-04,layover,907.00,EUR,775,760,1,1,TP,https://www.google.com/travel/flights?q=Round+trip+flights+DUS+to+JFK+2026-12-24+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,JFK,FRA,2026-12-23,2026-12-31,layover,1029.00,EUR,780,720,1,1,"AZ, LH",https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-23+return+2026-12-31+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,JFK,FRA,2026-12-24,2027-01-01,nonstop,1060.00,EUR,530,450,0,0,DE,https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,JFK,FRA,2026-12-24,2027-01-04,nonstop,1073.00,EUR,515,440,0,0,LH,https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-24+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,JFK,FRA,2026-12-23,2027-01-01,nonstop,1193.00,EUR,515,440,0,0,LH,https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+JFK+2026-12-23+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,FRA,2026-12-24,2027-01-01,layover,989.00,EUR,764,616,1,1,UA,https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+LGA+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,FRA,2026-12-24,2027-01-03,layover,989.00,EUR,764,616,1,1,UA,https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+LGA+2026-12-24+return+2027-01-03+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,FRA,2026-12-24,2027-01-02,layover,1015.00,EUR,764,1165,1,1,UA,https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+LGA+2026-12-24+return+2027-01-02+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,FRA,2026-12-23,2027-01-01,layover,1109.00,EUR,800,616,1,1,UA,https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+LGA+2026-12-23+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,FRA,2026-12-23,2027-01-04,layover,1109.00,EUR,800,616,1,1,UA,https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+LGA+2026-12-23+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,AMS,2026-12-23,2026-12-31,layover,1303.00,EUR,815,666,1,1,UA,https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-23+return+2026-12-31+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,AMS,2026-12-23,2027-01-02,layover,1393.00,EUR,815,666,1,1,UA,https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-23+return+2027-01-02+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,AMS,2026-12-23,2027-01-04,layover,1393.00,EUR,815,666,1,1,UA,https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-23+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,AMS,2026-12-24,2027-01-02,layover,1393.00,EUR,824,666,1,1,UA,https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-24+return+2027-01-02+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,AMS,2026-12-24,2027-01-04,layover,1393.00,EUR,824,666,1,1,UA,https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+LGA+2026-12-24+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,EWR,FRA,2026-12-24,2027-01-01,layover,816.00,EUR,920,990,1,1,TP,https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+EWR+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,EWR,DUS,2026-12-24,2027-01-01,layover,902.00,EUR,815,575,1,1,"LH, UA",https://www.google.com/travel/flights?q=Round+trip+flights+DUS+to+EWR+2026-12-24+return+2027-01-01+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,EWR,DUS,2026-12-23,2027-01-04,layover,1046.00,EUR,690,600,1,1,SK,https://www.google.com/travel/flights?q=Round+trip+flights+DUS+to+EWR+2026-12-23+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,EWR,AMS,2026-12-23,2026-12-31,nonstop,1298.00,EUR,520,460,0,0,UA,https://www.google.com/travel/flights?q=Round+trip+flights+AMS+to+EWR+2026-12-23+return+2026-12-31+economy+one+adult&curr=EUR&hl=en&gl=DE
