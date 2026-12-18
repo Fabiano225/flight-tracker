@@ -1,2 +1,2 @@
 trip,destination,origin,departure,return_date,category,price,currency,outbound_minutes,inbound_minutes,outbound_stops,inbound_stops,airlines,link
-jfk,JFK,DUS,2026-12-24,2027-01-04,layover,907.00,EUR,775,760,1,1,TP,https://www.google.com/travel/flights?q=Round+trip+flights+DUS+to+JFK+2026-12-24+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE
+jfk,LGA,FRA,2026-12-23,2027-01-04,layover,1207.00,EUR,1005,740,1,1,AA,https://www.google.com/travel/flights?q=Round+trip+flights+FRA+to+LGA+2026-12-23+return+2027-01-04+economy+one+adult&curr=EUR&hl=en&gl=DE
