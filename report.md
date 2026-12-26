@@ -2,7 +2,7 @@
 
 ## JFK flight tracker
 
-**LIVE** · 2026-12-26T11:06:04+00:00 · **expired**
+**LIVE** · 2026-12-26T17:06:10+00:00 · **expired**
 
 One adult, economy, EUR round-trip prices per person. Departure dates: 2026-12-23 to 2026-12-24.
 Trips last 8–12 days, returning by 2027-01-04. Direction duration limit: 1259 minutes including layovers.
@@ -21,7 +21,7 @@ The any-stops grid is not a layover-only grid. Actual itinerary stop counts dete
 
 ## LGA flight tracker
 
-**LIVE** · 2026-12-26T11:06:04+00:00 · **expired**
+**LIVE** · 2026-12-26T17:06:10+00:00 · **expired**
 
 One adult, economy, EUR round-trip prices per person. Departure dates: 2026-12-23 to 2026-12-24.
 Trips last 8–12 days, returning by 2027-01-04. Direction duration limit: 1259 minutes including layovers.
@@ -40,7 +40,7 @@ The any-stops grid is not a layover-only grid. Actual itinerary stop counts dete
 
 ## EWR flight tracker
 
-**LIVE** · 2026-12-26T11:06:04+00:00 · **expired**
+**LIVE** · 2026-12-26T17:06:10+00:00 · **expired**
 
 One adult, economy, EUR round-trip prices per person. Departure dates: 2026-12-23 to 2026-12-24.
 Trips last 8–12 days, returning by 2027-01-04. Direction duration limit: 1259 minutes including layovers.
