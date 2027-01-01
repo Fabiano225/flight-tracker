@@ -1,8 +1,8 @@
 {
   "trips": [
     {
-      "run_id": "c7fca3f85e2f4d55ac7b9e16f130253f",
-      "started": "2027-01-01T05:05:59+00:00",
+      "run_id": "ab046d55baa94764be73a3e7d6702219",
+      "started": "2027-01-01T11:05:37+00:00",
       "mode": "live",
       "trip": "jfk",
       "status": "expired",
@@ -75,8 +75,8 @@
       "quotes": []
     },
     {
-      "run_id": "73c7a553146541fd9297eeccb4631e93",
-      "started": "2027-01-01T05:05:59+00:00",
+      "run_id": "048bca99655349f1aa2a4f4d4dc6e661",
+      "started": "2027-01-01T11:05:37+00:00",
       "mode": "live",
       "trip": "jfk",
       "status": "expired",
@@ -149,8 +149,8 @@
       "quotes": []
     },
     {
-      "run_id": "b86fc61babdc4220bdf3e81930546899",
-      "started": "2027-01-01T05:05:59+00:00",
+      "run_id": "974e77f35a9a4943a2093f522f6f8b30",
+      "started": "2027-01-01T11:05:37+00:00",
       "mode": "live",
       "trip": "jfk",
       "status": "expired",
@@ -220,7 +220,7 @@
       "queued_check_status": 0,
       "queued_window_notice": 0,
       "calendar_dates_recovered": 0,
-      "pruned_rows": 437,
+      "pruned_rows": 11,
       "quotes": []
     }
   ]
